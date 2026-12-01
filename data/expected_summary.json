@@ -1,0 +1,29 @@
+{
+  "primary": {
+    "cases": 64,
+    "strict_savings": 40,
+    "row_optima": 46,
+    "bridge_optima": 48,
+    "row_rounding_failures": 64
+  },
+  "sensitivity": {
+    "cases": 64,
+    "strict_savings": 35,
+    "row_optima": 52,
+    "bridge_optima": 54
+  },
+  "fidelity": {
+    "cases": 64,
+    "strict_improvements": 51,
+    "status_0": 45,
+    "status_1": 19
+  },
+  "theory": {
+    "weighted_reversible_cases": 3195,
+    "bipartite_constructions": 63
+  },
+  "enumeration": {
+    "graphs": 43,
+    "checked_kernels": 801812
+  }
+}

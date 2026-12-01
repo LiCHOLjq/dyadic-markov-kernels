@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+ca-GrQc.txt.gz
+facebook_combined.txt.gz
+p2p-Gnutella06.txt.gz
+wiki-Vote.txt.gz
+network-inputs/
+certificate-check/
+optimizer-replay/

@@ -1,0 +1,51 @@
+{
+  "file": "priority_tables.json.gz",
+  "sha256": "1418a788f81e48c1f1b28d47789336b4551ba640de050e971825664df8458ef3",
+  "schema": "SHA256 of compact JSON [source, domain, numeric source IDs] maps to a nonnegative order rank. No original seed or source IDs are stored.",
+  "scope": "Frozen official inputs only; four retained patches per source, ordering A/B and sizes 10/18. Neighbor entries cover all sort-key queries made by these traversals. Missing queries are rejected, never filled with a new ordering.",
+  "supported_sizes": [
+    10,
+    18
+  ],
+  "patches_per_cell": 4,
+  "source_sha256": {
+    "ca-GrQc.txt.gz": "a254442cdf5d684712578b630c2e0d7543518ab154ef2341cabb607572ce7230",
+    "facebook_combined.txt.gz": "125e84db872eeba443d270c70315c256b0af43a502fcfe51f50621166ad035d7",
+    "p2p-Gnutella06.txt.gz": "6a434703d41d94a66cad5caa5747ac0c5676e99dec3127f178fb523f62c055b8",
+    "wiki-Vote.txt.gz": "7d3e53626e14b8b09fb3b396bece9d481ad606bd64ceab066349ff57d4ada7fc"
+  },
+  "entries": {
+    "A/ca-GrQc.txt.gz": {
+      "anchor_entries": 5241,
+      "neighbor_entries": 467
+    },
+    "A/facebook_combined.txt.gz": {
+      "anchor_entries": 4039,
+      "neighbor_entries": 2350
+    },
+    "A/p2p-Gnutella06.txt.gz": {
+      "anchor_entries": 8717,
+      "neighbor_entries": 743
+    },
+    "A/wiki-Vote.txt.gz": {
+      "anchor_entries": 7115,
+      "neighbor_entries": 4902
+    },
+    "B/ca-GrQc.txt.gz": {
+      "anchor_entries": 5241,
+      "neighbor_entries": 371
+    },
+    "B/facebook_combined.txt.gz": {
+      "anchor_entries": 4039,
+      "neighbor_entries": 2413
+    },
+    "B/p2p-Gnutella06.txt.gz": {
+      "anchor_entries": 8717,
+      "neighbor_entries": 822
+    },
+    "B/wiki-Vote.txt.gz": {
+      "anchor_entries": 7115,
+      "neighbor_entries": 4358
+    }
+  }
+}

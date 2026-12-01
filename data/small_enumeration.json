@@ -1,0 +1,1020 @@
+{
+  "graphs": 43,
+  "checked_kernels": 801812,
+  "first_separation": {
+    "vertices": 4,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "reversible_bits": 3,
+    "stationary_bits": 2,
+    "checked_kernels": 10,
+    "numerators": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        1
+      ]
+    ]
+  },
+  "records": [
+    {
+      "vertices": 2,
+      "edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "reversible_bits": 0,
+      "stationary_bits": 0,
+      "checked_kernels": 1
+    },
+    {
+      "vertices": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 4
+    },
+    {
+      "vertices": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 4
+    },
+    {
+      "vertices": 3,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 4
+    },
+    {
+      "vertices": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 1
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reversible_bits": 2,
+      "stationary_bits": 2,
+      "checked_kernels": 43
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 4
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 4
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 3,
+      "checked_kernels": 164275
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 4
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 4
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 3,
+      "checked_kernels": 139087
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reversible_bits": 2,
+      "stationary_bits": 2,
+      "checked_kernels": 139
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 4
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 3,
+      "checked_kernels": 31523
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 4
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 3,
+      "checked_kernels": 30653
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 1
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 2,
+      "checked_kernels": 10
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 4
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 4
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 3,
+      "checked_kernels": 46127
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 4
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 2,
+      "stationary_bits": 2,
+      "checked_kernels": 163
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 3,
+      "checked_kernels": 26771
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 4
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 1
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 3,
+      "checked_kernels": 29421
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 2,
+      "checked_kernels": 28
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 4
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 4
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 1,
+      "stationary_bits": 1,
+      "checked_kernels": 1
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 2,
+      "stationary_bits": 2,
+      "checked_kernels": 169
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 3,
+      "checked_kernels": 26699
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 3,
+      "checked_kernels": 28935
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 2,
+      "checked_kernels": 37
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 3,
+      "checked_kernels": 93951
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 3,
+      "checked_kernels": 91721
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 2,
+      "checked_kernels": 100
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 3,
+      "checked_kernels": 91640
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 2,
+      "checked_kernels": 109
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 3,
+      "stationary_bits": 2,
+      "checked_kernels": 145
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reversible_bits": 2,
+      "stationary_bits": 2,
+      "checked_kernels": 1
+    }
+  ]
+}
