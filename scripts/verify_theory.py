@@ -126,7 +126,7 @@ def check_bipartite(a):
             'gap_bits': gap, 'status': 'passed'}
 
 
-def check_bridge_bound(artifact):
+def check_bridge_bound(artifact, mode='check'):
     source = artifact / 'results.json'
     data = json.loads(source.read_bytes())
     rows = []
@@ -156,13 +156,21 @@ def check_bridge_bound(artifact):
                              'row_bits': row_bits, 'bridge_bits': bridge_bits,
                              'feasible_bits': feasible, 'L': L,
                              'bridges': sorted(bridges)})
-    assert row_total == 46 and bridge_total == 48
-    assert [(x['dataset'], x['patch_one_based']) for x in rows] == [
-        ('ca-GrQc.txt.gz', 6), ('ca-GrQc.txt.gz', 15)]
-    return {'source_file': 'artifact/results.json',
+    expected = {'row_certified': 46, 'bridge_certified': 48,
+                'newly_certified_instances': [['ca-GrQc.txt.gz', 6], ['ca-GrQc.txt.gz', 15]]}
+    observed = {'row_certified': row_total, 'bridge_certified': bridge_total,
+                'newly_certified_instances': [[x['dataset'], x['patch_one_based']] for x in rows]}
+    differences = {key: {'expected': expected[key], 'observed': observed[key]}
+                   for key in expected if expected[key] != observed[key]}
+    if mode == 'check':
+        assert not differences, ('Archived bridge-reference mismatch', differences)
+    return {'source_file': 'results.json',
             'source_sha256': sha256(source.read_bytes()).hexdigest(),
             'original_row_certified': row_total, 'bridge_certified': bridge_total,
-            'newly_certified': rows, 'status': 'passed'}
+            'count_scope': 'Counts describe the supplied primary results, including replay results.',
+            'newly_certified': rows, 'status': 'passed',
+            'archive_comparison': {'enforced': mode == 'check', 'matches': not differences,
+                                   'differences': differences}}
 
 
 def main():
@@ -171,6 +179,8 @@ def main():
                         default=Path(__file__).resolve().parents[2] / 'artifact')
     parser.add_argument('--output', type=Path,
                         default=Path(__file__).with_name('theory_verification.json'))
+    parser.add_argument('--mode', choices=('check', 'replay'), default='check',
+                        help='Enforce historical bridge counts only in check mode.')
     args = parser.parse_args()
     family = [check_bipartite(a) for a in range(2, 65)]
     for t in range(2, 7):
@@ -179,17 +189,20 @@ def main():
         assert r['reversible_bits'] == 2 * t and r['gap_bits'] == t - 1
     report = {
         'status': 'passed',
+        'mode': args.mode,
         'scope': 'Supplementary exact checks for revised theory; original experiment files unchanged.',
         'arithmetic': 'Unbounded Python integers; no floating-point optimizer.',
         'general_reversible': check_general_reversible(),
         'four_vertex': check_four_vertex(),
         'bipartite': {'checked_a': [2, 64], 'constructions': family,
                       'dyadic_gap_family_t': [2, 6], 'status': 'passed'},
-        'bridge_bound': check_bridge_bound(args.artifact),
+        'bridge_bound': check_bridge_bound(args.artifact, args.mode),
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2), encoding='utf8')
-    print('Passed: 3195 weighted reversible cases, 63 bipartite constructions, four-state current, 48 bridge certificates.')
+    print(f"Passed: {report['general_reversible']['weighted_cases']} weighted reversible cases, "
+          f"{len(family)} bipartite constructions, four-state current, "
+          f"{report['bridge_bound']['bridge_certified']} bridge certificates in the supplied results.")
 
 
 if __name__ == '__main__':
